@@ -29,9 +29,43 @@ Press tab to see a list of available methods/attributes.
 writing ? after the method and running the cell.
 
 **.method() versus .method**
-* Methods with Parentheses (method()): **These are functions** that are associated with an object or a class in Python. Examples include print(), append(), sort(), etc. These methods typically perform some action or computation and may or may not return a value.
-* Methods without Parentheses (method): **These are attributes** of an object or a class in Python.
+* Methods or attributes with Parentheses (method()): **These are functions** that are associated with an object or a class in Python. Examples include print(), append(), sort(), etc. These methods typically perform some action or computation and may or may not return a value.
+* Methods or attributes without Parentheses (method): **These are attributes** of an object or a class in Python.
 Examples include dtypes, shape, size, etc., in libraries like NumPy or pandas.
+* Attributes:
+Attributes are data associated with an object.
+They represent characteristics or properties of the object.
+Attributes can be accessed using dot notation (object.attribute).
+* Methods:
+Methods are functions associated with an object or a class.
+They represent actions or behaviors that the object or class can perform.
+Methods can be invoked using dot notation followed by parentheses (object.method()).
+
+
+Let's continue with the analogy of the Car class to illustrate some common attributes (characteristics) and methods (actions) that might be defined for a car:
+
+Attributes (Characteristics):
+
+Make: The brand or manufacturer of the car (e.g., Toyota, Honda).
+Model: The specific model of the car (e.g., Camry, Civic).
+Color: The color of the car's exterior (e.g., blue, red).
+
+Methods (Actions):
+
+Drive: Start the car's engine and move the car forward.
+Stop: Bring the car to a complete stop.
+Accelerate: Increase the car's speed.
+
+`# Create a list`
+`my_list = [1, 2, 3, 4, 5]`
+
+`# Accessing the length attribute`
+`print(len(my_list))  # Output: 5`
+
+`# Using the append method`
+`my_list.append(6)`
+`print(my_list)  # Output: [1, 2, 3, 4, 5, 6]`
+
 
 
 
