@@ -28,29 +28,19 @@ Press tab to see a list of available methods/attributes.
 * Pulling up Docstrings
 writing ? after the method and running the cell.
 
-**.method() versus .method**
-* Methods or attributes with Parentheses (method()): **These are functions** that are associated with an object or a class in Python. Examples include print(), append(), sort(), etc. These methods typically perform some action or computation and may or may not return a value.
-* Methods or attributes without Parentheses (method): **These are attributes** of an object or a class in Python.
-Examples include dtypes, shape, size, etc., in libraries like NumPy or pandas.
 * Attributes:
-Attributes are data associated with an object.
-They represent characteristics or properties of the object.
-Attributes can be accessed using dot notation (object.attribute).
+Attributes are data associated with an object. They represent characteristics or properties of the object. Attributes can be accessed using dot notation (object.attribute). dtypes, shape, size, etc., in libraries like NumPy or pandas.
 * Methods:
-Methods are functions associated with an object or a class.
-They represent actions or behaviors that the object or class can perform.
-Methods can be invoked using dot notation followed by parentheses (object.method()).
+Methods are functions associated with an object or a class. They represent actions or behaviors that the object or class can perform. Methods can be invoked using dot notation followed by parentheses (object.method()). print(), append(), sort()
 
+* Let's continue with the analogy of the Car class to illustrate some common attributes (characteristics) and methods (actions) that might be defined for a car:
 
-Let's continue with the analogy of the Car class to illustrate some common attributes (characteristics) and methods (actions) that might be defined for a car:
-
-Attributes (Characteristics):
-
+* Attributes (Characteristics):
 Make: The brand or manufacturer of the car (e.g., Toyota, Honda).
 Model: The specific model of the car (e.g., Camry, Civic).
 Color: The color of the car's exterior (e.g., blue, red).
 
-Methods (Actions):
+* Methods (Actions):
 
 Drive: Start the car's engine and move the car forward.
 Stop: Bring the car to a complete stop.
