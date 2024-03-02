@@ -56,10 +56,11 @@ Accelerate: Increase the car's speed.
 `my_list.append(6)`
 `print(my_list)  # Output: [1, 2, 3, 4, 5, 6]`
 
-
-
-
-
+`import pandas as pd`
+`pd?`
+`# use Tab to list available methods and attirbutes`
+`pd.`
+`pd.DataFrame?`
 
 Try This Out Yourself
 
